@@ -2,13 +2,14 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Я УСТАЛА БИНГО</title>
     <style>
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
+            -webkit-tap-highlight-color: transparent;
         }
 
         body {
@@ -18,12 +19,12 @@
                 radial-gradient(circle at 20% 30%, rgba(255, 200, 210, 0.25) 0%, transparent 25%),
                 radial-gradient(circle at 80% 70%, rgba(210, 180, 140, 0.2) 0%, transparent 30%),
                 radial-gradient(circle at 50% 50%, rgba(255, 220, 220, 0.15) 0%, transparent 40%);
-            font-family: 'Segoe UI', 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            padding: 20px;
+            padding: 16px;
             position: relative;
             overflow-x: hidden;
         }
@@ -37,30 +38,26 @@
             font-size: 2.5rem;
         }
 
-        .bg-heart-1 { top: 5%; left: 3%; transform: rotate(-15deg); font-size: 3rem; }
-        .bg-heart-2 { bottom: 8%; right: 5%; transform: rotate(20deg); font-size: 4rem; }
-        .bg-heart-3 { top: 15%; right: 8%; transform: rotate(10deg); font-size: 2.2rem; }
-        .bg-heart-4 { bottom: 20%; left: 6%; transform: rotate(-25deg); font-size: 2.8rem; }
-        .bg-coffee-1 { top: 30%; left: 1%; font-size: 3rem; transform: rotate(15deg); }
-        .bg-coffee-2 { bottom: 35%; right: 2%; font-size: 2.6rem; transform: rotate(-10deg); }
-        .bg-coffee-3 { top: 55%; left: 2%; font-size: 2.4rem; transform: rotate(30deg); }
-        .bg-bean-1 { top: 12%; left: 12%; font-size: 1.8rem; transform: rotate(40deg); }
-        .bg-bean-2 { bottom: 12%; right: 12%; font-size: 2rem; transform: rotate(-30deg); }
-        .bg-bean-3 { top: 70%; left: 8%; font-size: 1.6rem; transform: rotate(60deg); }
-        .bg-bean-4 { top: 45%; right: 5%; font-size: 1.9rem; transform: rotate(-45deg); }
-        .bg-char-1 { bottom: 5%; left: 15%; font-size: 3.2rem; transform: rotate(-5deg); }
-        .bg-char-2 { top: 8%; right: 20%; font-size: 2.8rem; transform: rotate(8deg); }
-        .bg-char-3 { bottom: 40%; left: 3%; font-size: 2.5rem; transform: rotate(-12deg); }
+        .bg-heart-1 { top: 4%; left: 2%; transform: rotate(-15deg); font-size: 2.8rem; }
+        .bg-heart-2 { bottom: 6%; right: 4%; transform: rotate(20deg); font-size: 3.5rem; }
+        .bg-heart-3 { top: 12%; right: 5%; transform: rotate(10deg); font-size: 2rem; }
+        .bg-heart-4 { bottom: 18%; left: 4%; transform: rotate(-25deg); font-size: 2.4rem; }
+        .bg-coffee-1 { top: 28%; left: 1%; font-size: 2.6rem; transform: rotate(15deg); }
+        .bg-coffee-2 { bottom: 32%; right: 1%; font-size: 2.4rem; transform: rotate(-10deg); }
+        .bg-bean-1 { top: 10%; left: 10%; font-size: 1.6rem; transform: rotate(40deg); }
+        .bg-bean-2 { bottom: 10%; right: 10%; font-size: 1.8rem; transform: rotate(-30deg); }
+        .bg-char-1 { bottom: 3%; left: 12%; font-size: 2.8rem; transform: rotate(-5deg); }
+        .bg-char-2 { top: 6%; right: 15%; font-size: 2.5rem; transform: rotate(8deg); }
 
         .container {
             position: relative;
             z-index: 2;
-            background: rgba(255, 250, 240, 0.88);
+            background: rgba(255, 250, 240, 0.9);
             backdrop-filter: blur(6px);
-            border-radius: 40px;
-            padding: 30px 25px 35px;
-            box-shadow: 0 15px 35px rgba(180, 140, 120, 0.25), 0 0 0 2px rgba(255, 220, 200, 0.6) inset;
-            max-width: 760px;
+            border-radius: 36px;
+            padding: 24px 18px 28px;
+            box-shadow: 0 12px 30px rgba(180, 140, 120, 0.22), 0 0 0 2px rgba(255, 220, 200, 0.6) inset;
+            max-width: 680px;
             width: 100%;
             border: 1px solid rgba(255, 200, 180, 0.8);
         }
@@ -69,22 +66,20 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 15px;
-            margin-bottom: 8px;
+            gap: 12px;
+            margin-bottom: 10px;
             flex-wrap: wrap;
-            position: relative;
         }
 
         h1 {
-            font-size: 2.8rem;
+            font-size: 2.4rem;
             font-weight: 800;
-            letter-spacing: 3px;
+            letter-spacing: 2px;
             color: #8b5a4a;
-            text-shadow: 2px 2px 0 #fce4d6, 4px 4px 0 rgba(200, 150, 130, 0.3);
+            text-shadow: 2px 2px 0 #fce4d6;
             text-align: center;
-            font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
-            word-break: break-word;
-            line-height: 1.2;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            line-height: 1.15;
         }
 
         .edit-btn {
@@ -92,23 +87,17 @@
             border: 2px solid #c89a88;
             color: #6d4c3d;
             border-radius: 50px;
-            padding: 8px 18px;
-            font-size: 1rem;
+            padding: 8px 16px;
+            font-size: 0.95rem;
             font-weight: 600;
             cursor: pointer;
-            transition: all 0.2s ease;
+            transition: all 0.15s ease;
             font-family: inherit;
             box-shadow: 0 3px 0 #b88a78;
             display: flex;
             align-items: center;
             gap: 6px;
             white-space: nowrap;
-        }
-
-        .edit-btn:hover {
-            background: #f0d8cc;
-            transform: translateY(-1px);
-            box-shadow: 0 5px 0 #b88a78;
         }
 
         .edit-btn:active {
@@ -125,13 +114,13 @@
 
         .rules {
             text-align: center;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             color: #8a6e5e;
             margin-bottom: 14px;
-            line-height: 1.5;
-            background: rgba(255, 240, 230, 0.7);
-            padding: 8px 14px;
-            border-radius: 16px;
+            line-height: 1.4;
+            background: rgba(255, 240, 230, 0.75);
+            padding: 8px 12px;
+            border-radius: 14px;
             border: 1px dashed #d4b0a0;
         }
 
@@ -142,53 +131,45 @@
         .bingo-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 12px;
-            margin: 15px 0 10px;
+            gap: 10px;
+            margin: 10px 0 8px;
         }
 
         .bingo-cell {
             aspect-ratio: 1 / 1;
             background: #fef9f5;
-            border: 3px solid #e0c0b0;
-            border-radius: 20px;
+            border: 2.5px solid #e0c0b0;
+            border-radius: 18px;
             display: flex;
             align-items: center;
             justify-content: center;
             text-align: center;
-            padding: 10px 8px;
+            padding: 8px 6px;
             font-size: 0.95rem;
             font-weight: 600;
             color: #5d3f32;
             cursor: pointer;
-            transition: all 0.2s ease;
-            line-height: 1.3;
+            transition: transform 0.1s ease, background-color 0.15s ease, border-color 0.15s ease;
+            line-height: 1.25;
             word-break: break-word;
-            box-shadow: 0 4px 0 #d4b0a0, 0 6px 12px rgba(160, 120, 100, 0.1);
+            box-shadow: 0 4px 0 #d4b0a0;
             position: relative;
             user-select: none;
-            font-family: 'Segoe UI', 'Comic Sans MS', cursive, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
             overflow: hidden;
-            min-height: 80px;
-        }
-
-        .bingo-cell:hover {
-            background: #fff5ed;
-            transform: translateY(-2px);
-            box-shadow: 0 6px 0 #d4b0a0, 0 8px 16px rgba(160, 120, 100, 0.15);
-            border-color: #d4a898;
+            min-height: 76px;
         }
 
         .bingo-cell:active {
-            transform: translateY(2px);
-            box-shadow: 0 2px 0 #d4b0a0, 0 4px 8px rgba(160, 120, 100, 0.1);
+            transform: translateY(1px);
         }
 
-        /* Явное переключение цвета для отмеченных клеток */
+        /* Отмеченная клетка */
         .bingo-cell.marked {
             background: #ffd9d9 !important;
             border-color: #e88a8a !important;
-            color: #8b3a3a !important;
-            box-shadow: 0 4px 0 #d47a7a, 0 6px 12px rgba(200, 100, 100, 0.2) !important;
+            color: #7a2e2e !important;
+            box-shadow: 0 4px 0 #d47a7a !important;
         }
 
         .bingo-cell.marked::after {
@@ -196,88 +177,60 @@
             position: absolute;
             top: 4px;
             right: 6px;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             color: #c44a4a;
-            opacity: 0.8;
         }
 
+        /* Победная линия */
         .bingo-cell.win-cell {
             background: #ffe8a8 !important;
             border-color: #e0b040 !important;
             box-shadow: 0 0 0 3px rgba(224, 176, 64, 0.4), 0 4px 0 #c89830 !important;
-            animation: winPulse 0.6s ease infinite alternate;
         }
 
-        @keyframes winPulse {
-            from { box-shadow: 0 0 0 3px rgba(224, 176, 64, 0.3), 0 4px 0 #c89830; }
-            to { box-shadow: 0 0 0 8px rgba(224, 176, 64, 0.15), 0 4px 0 #c89830; }
-        }
-
-        .bingo-cell.editing {
-            background: #fff8e7;
-            border-color: #e0b070;
-            box-shadow: 0 0 0 4px rgba(224, 176, 112, 0.3);
-        }
-
+        /* Режим редактирования */
+        .bingo-cell.editing,
         .bingo-cell[contenteditable="true"] {
             outline: none;
             cursor: text;
-            background: #fffef5;
-            border-color: #d4a878;
-            box-shadow: 0 0 0 3px rgba(212, 168, 120, 0.3);
-        }
-
-        .bingo-cell[contenteditable="true"]:focus {
-            background: #fffef0;
-            border-color: #c89860;
-            box-shadow: 0 0 0 4px rgba(200, 152, 96, 0.35);
-        }
-
-        .bingo-cell[contenteditable="true"]:hover {
-            transform: none;
-            box-shadow: 0 0 0 3px rgba(212, 168, 120, 0.3);
+            background: #fffef5 !important;
+            border-color: #d4a878 !important;
+            box-shadow: 0 0 0 3px rgba(212, 168, 120, 0.35) !important;
+            transform: none !important;
         }
 
         .hint {
             text-align: center;
-            font-size: 0.85rem;
+            font-size: 0.8rem;
             color: #a88878;
-            margin-top: 8px;
+            margin-top: 6px;
             font-style: italic;
         }
 
         .win-message {
             text-align: center;
-            font-size: 1.2rem;
+            font-size: 1.15rem;
             font-weight: 800;
             color: #b8860b;
-            margin-top: 6px;
-            min-height: 1.6em;
-            letter-spacing: 1px;
-            text-shadow: 1px 1px 0 #fff8e0;
+            margin-top: 4px;
+            min-height: 1.5em;
+            letter-spacing: 0.5px;
         }
 
+        /* Адаптив для телефонов */
         @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
             .container {
-                padding: 20px 15px 25px;
-                border-radius: 30px;
+                padding: 18px 12px 22px;
+                border-radius: 28px;
             }
 
             h1 {
-                font-size: 1.9rem;
-                letter-spacing: 2px;
-            }
-
-            .bingo-grid {
-                gap: 8px;
-            }
-
-            .bingo-cell {
-                font-size: 0.75rem;
-                padding: 6px 4px;
-                border-radius: 14px;
-                min-height: 65px;
-                border-width: 2px;
+                font-size: 1.85rem;
+                letter-spacing: 1px;
             }
 
             .edit-btn {
@@ -285,45 +238,44 @@
                 padding: 6px 12px;
             }
 
-            .bg-decor {
-                font-size: 1.8rem !important;
-            }
-
-            .bg-heart-1, .bg-heart-2 { font-size: 2rem !important; }
-            .bg-coffee-1, .bg-coffee-2 { font-size: 2rem !important; }
-
             .rules {
                 font-size: 0.78rem;
                 padding: 6px 10px;
             }
+
+            .bingo-grid {
+                gap: 7px;
+            }
+
+            .bingo-cell {
+                font-size: 0.82rem;
+                padding: 5px 4px;
+                border-radius: 14px;
+                min-height: 68px;
+                border-width: 2px;
+                box-shadow: 0 3px 0 #d4b0a0;
+            }
+
+            .bingo-cell.marked {
+                box-shadow: 0 3px 0 #d47a7a !important;
+            }
         }
 
-        @media (max-width: 400px) {
+        @media (max-width: 380px) {
             h1 {
                 font-size: 1.5rem;
             }
 
-            .bingo-cell {
-                font-size: 0.65rem;
-                padding: 4px 3px;
-                min-height: 55px;
-                border-radius: 10px;
+            .bingo-grid {
                 gap: 5px;
             }
 
-            .bingo-grid {
-                gap: 6px;
+            .bingo-cell {
+                font-size: 0.72rem;
+                padding: 4px 3px;
+                min-height: 60px;
+                border-radius: 12px;
             }
-        }
-
-        @keyframes pop {
-            0% { transform: scale(1); }
-            50% { transform: scale(1.08); }
-            100% { transform: scale(1); }
-        }
-
-        .bingo-cell.marked {
-            animation: pop 0.25s ease;
         }
     </style>
 </head>
@@ -335,14 +287,10 @@
     <div class="bg-decor bg-heart-4">❤️</div>
     <div class="bg-decor bg-coffee-1">☕</div>
     <div class="bg-decor bg-coffee-2">☕</div>
-    <div class="bg-decor bg-coffee-3">☕</div>
     <div class="bg-decor bg-bean-1">🫘</div>
     <div class="bg-decor bg-bean-2">🫘</div>
-    <div class="bg-decor bg-bean-3">🫘</div>
-    <div class="bg-decor bg-bean-4">🫘</div>
     <div class="bg-decor bg-char-1">🐱</div>
     <div class="bg-decor bg-char-2">🐻</div>
-    <div class="bg-decor bg-char-3">🐰</div>
 
     <div class="container">
         <div class="header">
@@ -357,22 +305,29 @@
         </div>
 
         <div class="bingo-grid" id="bingoGrid">
+            <!-- 1 ряд -->
             <div class="bingo-cell" data-index="0">Я устала</div>
-            <div class="bingo-cell" data-index="1">Было много людей на работе</div>
-            <div class="bingo-cell" data-index="2">Хочу кофе</div>
-            <div class="bingo-cell" data-index="3">Не трогай меня</div>
-            <div class="bingo-cell" data-index="4">Сегодня без сил</div>
-            <div class="bingo-cell" data-index="5">Опять эти люди</div>
-            <div class="bingo-cell" data-index="6">Мне нужен выходной</div>
-            <div class="bingo-cell" data-index="7">Я не выспалась</div>
+            <div class="bingo-cell" data-index="1">Пришло много людей сразу</div>
+            <div class="bingo-cell" data-index="2">Проспала</div>
+            <div class="bingo-cell" data-index="3">Кристина бесит</div>
+
+            <!-- 2 ряд -->
+            <div class="bingo-cell" data-index="4">Надя бесит, но не сильно</div>
+            <div class="bingo-cell" data-index="5">Черубеками воняет</div>
+            <div class="bingo-cell" data-index="6">Анфиса..что-то делает</div>
+            <div class="bingo-cell" data-index="7">такси за 300</div>
+
+            <!-- 3 ряд -->
             <div class="bingo-cell" data-index="8">Всё бесит</div>
             <div class="bingo-cell" data-index="9">Хочу домой</div>
-            <div class="bingo-cell" data-index="10">Устала от всех</div>
-            <div class="bingo-cell" data-index="11">Давай просто полежим</div>
-            <div class="bingo-cell" data-index="12">Я как выжатый лимон</div>
+            <div class="bingo-cell" data-index="10">покакала</div>
+            <div class="bingo-cell" data-index="11">Опять ЭТИ приходили</div>
+
+            <!-- 4 ряд -->
+            <div class="bingo-cell" data-index="12">Чего-то не хватает</div>
             <div class="bingo-cell" data-index="13">Ненавижу понедельники</div>
-            <div class="bingo-cell" data-index="14">Хочу в кроватку</div>
-            <div class="bingo-cell" data-index="15">Оставь меня в покое</div>
+            <div class="bingo-cell" data-index="14">Саша премию дал</div>
+            <div class="bingo-cell" data-index="15">Хороший день</div>
         </div>
 
         <div class="win-message" id="winMessage"></div>
@@ -391,10 +346,13 @@
 
             let isEditMode = false;
 
-            // Загрузка текстов
+            // Новые ключи v4, чтобы сбросить старые сохранения из кэша
+            const TEXTS_KEY = 'bingo_tired_texts_v4';
+            const MARKED_KEY = 'bingo_marked_v4';
+
             function loadTexts() {
                 try {
-                    const saved = localStorage.getItem('bingo_tired_texts_v3');
+                    const saved = localStorage.getItem(TEXTS_KEY);
                     if (saved) {
                         const parsed = JSON.parse(saved);
                         if (Array.isArray(parsed) && parsed.length === 16) {
@@ -405,18 +363,16 @@
                 return null;
             }
 
-            // Сохранение текстов
             function saveTexts() {
                 const texts = cells.map(cell => cell.textContent.trim());
                 try {
-                    localStorage.setItem('bingo_tired_texts_v3', JSON.stringify(texts));
+                    localStorage.setItem(TEXTS_KEY, JSON.stringify(texts));
                 } catch (e) {}
             }
 
-            // Загрузка отметок
             function loadMarked() {
                 try {
-                    const saved = localStorage.getItem('bingo_marked_v3');
+                    const saved = localStorage.getItem(MARKED_KEY);
                     if (saved) {
                         const parsed = JSON.parse(saved);
                         if (Array.isArray(parsed) && parsed.length === 16) {
@@ -427,16 +383,14 @@
                 return Array(16).fill(false);
             }
 
-            // Сохранение отметок
             function saveMarked(marked) {
                 try {
-                    localStorage.setItem('bingo_marked_v3', JSON.stringify(marked));
+                    localStorage.setItem(MARKED_KEY, JSON.stringify(marked));
                 } catch (e) {}
             }
 
             let markedState = loadMarked();
 
-            // Проверка победы
             function checkWin() {
                 const lines = [];
 
@@ -470,7 +424,6 @@
                 }
             }
 
-            // Обновление визуального состояния клеток
             function updateCellsVisual() {
                 cells.forEach((cell, i) => {
                     if (markedState[i]) {
@@ -482,7 +435,6 @@
                 checkWin();
             }
 
-            // Применение сохранённых текстов
             function applySavedTexts() {
                 const saved = loadTexts();
                 if (saved) {
@@ -492,7 +444,7 @@
                 }
             }
 
-            // Делегирование клика по сетке
+            // Делегирование клика / тапа
             grid.addEventListener('click', function(e) {
                 const cell = e.target.closest('.bingo-cell');
                 if (!cell) return;
@@ -503,15 +455,8 @@
                 markedState[idx] = !markedState[idx];
                 saveMarked(markedState);
                 updateCellsVisual();
-
-                if (markedState[idx]) {
-                    cell.style.animation = 'none';
-                    void cell.offsetWidth;
-                    cell.style.animation = 'pop 0.25s ease';
-                }
             });
 
-            // Обработчики редактирования
             function handleBlur(e) {
                 const cell = e.target;
                 let newText = cell.textContent.trim();
@@ -529,7 +474,6 @@
                 }
             }
 
-            // Переключение режима редактирования
             function toggleEditMode() {
                 isEditMode = !isEditMode;
 
@@ -560,7 +504,6 @@
                 }
             }
 
-            // Инициализация
             applySavedTexts();
             updateCellsVisual();
             editToggle.addEventListener('click', toggleEditMode);
